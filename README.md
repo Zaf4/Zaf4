@@ -15,7 +15,7 @@ I build open-source tools for single-cell biology and data visualization at [**@
 
 **[cytoplex](https://github.com/datavil/cytoplex)** · Single-cell analysis for data bigger than your memory. A streaming Rust engine with a Python API.
 
-### Also
+### Other apps
 
 **[profold](https://github.com/odexion/profold)** · A small, fast viewer for proteins, molecules, crystals and simulations.
 

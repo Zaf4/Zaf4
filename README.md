@@ -7,18 +7,22 @@ I build open-source tools for single-cell biology and data visualization at [**@
 
 ### Single-cell and plotting
 
-**[cellview](https://github.com/datavil/cellview)** · Single-cell analysis you can see. Go from raw counts to clusters, trajectories and finished figures in one window, and leave with the methods section and the Python code.
+**[cellview](https://github.com/datavil/cellview)** · A desktop app that takes you from raw counts to finished figures, no code needed.
 
-**[cellestial](https://github.com/datavil/cellestial)** · The Grammar of Graphics for single-cell and spatial omics. Interactive, layered plots, ready for publication.
+**[cellestial](https://github.com/datavil/cellestial)** · The Grammar of Graphics for single-cell and spatial omics.
 
-**[ggrust](https://github.com/datavil/ggrust)** · The Grammar of Graphics in Rust, for Python.
+**[ggrust](https://github.com/datavil/ggrust)** · The Grammar of Graphics for Python, at the speed of Rust.
 
-**[cytoplex](https://github.com/datavil/cytoplex)** · Single-cell analysis for data bigger than your memory. A streaming Rust engine with a Python API.
+**[cytoplex](https://github.com/datavil/cytoplex)** · Single-cell analysis for data bigger than your memory.
 
 ### Other apps
 
-**[profold](https://github.com/odexion/profold)** · A small, fast viewer for proteins, molecules, crystals and simulations.
+**[profold](https://github.com/odexion/profold)** · A fast window into proteins, crystals and simulations.
 
-**[refman](https://github.com/datavil/refman)** · A reference manager that keeps papers, citations and notes together, and lets you chat with your library.
+**[refman](https://github.com/datavil/refman)** · A library of your papers that you can talk to.
 
-**[ztorrent](https://github.com/odexion/ztorrent)**, **[notchy](https://github.com/odexion/notchy)** and **[sidy](https://github.com/odexion/sidy)** · A torrent client, a Dynamic Island for the MacBook notch, and a dot-matrix sidebar for macOS.
+**[ztorrent](https://github.com/odexion/ztorrent)** · A simple torrent client for macOS, Windows and Linux.
+
+**[notchy](https://github.com/odexion/notchy)** · Your music, timers and coding agents, in the MacBook notch.
+
+**[sidy](https://github.com/odexion/sidy)** · Your Mac at a glance, in dot matrix.
